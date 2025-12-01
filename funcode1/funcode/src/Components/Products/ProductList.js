@@ -32,6 +32,7 @@ const productLists=[
         onSale: false,
         newArrival: true,
         category: 'kids',
+       
     },
 
     {
@@ -43,6 +44,7 @@ const productLists=[
         onSale: false,
         newArrival: true,
         category: 'kids',
+     
     },
 
     {
@@ -54,6 +56,7 @@ const productLists=[
         onSale: true,
         newArrival: false,
         category: 'womens',
+       
     },
 
     {
@@ -65,6 +68,7 @@ const productLists=[
         onSale: false,
         newArrival: true,
         category: 'womens',
+       
     },
 
     {
@@ -76,6 +80,7 @@ const productLists=[
         onSale: false,
         newArrival: true,
         category: 'mens',
+       
     },
 
     {
@@ -87,6 +92,7 @@ const productLists=[
         onSale: true,
         newArrival: false,
         category: 'womens',
+       
     },
 
     {
@@ -98,6 +104,7 @@ const productLists=[
         onSale: false,
         newArrival: true,
         category: 'mens',
+       
     },
 
     {
@@ -109,6 +116,7 @@ const productLists=[
         onSale: true,
         newArrival: false,
         category: 'mens',
+    
     },
 
     {
@@ -120,6 +128,7 @@ const productLists=[
         onSale: false,
         newArrival: false,
         category: 'womens',
+       
     },
 
     {
@@ -131,6 +140,7 @@ const productLists=[
         onSale: true,
         newArrival: false,
         category: 'mens',
+       
     },
 
     {
@@ -142,6 +152,7 @@ const productLists=[
         onSale: false,
         newArrival: false,
         category: 'kids',
+       
     },
 
 ]
